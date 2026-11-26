@@ -1,0 +1,14 @@
+# Test-Modelle
+
+# RAG
+nomic-embed-text
+embeddinggemma-2:740m
+embeddinggemma:300m
+
+# New Modelle zum testen
+qwen3.6:27b
+qwen3-coder:30b
+gpt-oss:20b
+devstral:24b
+glm-4.7-flash
+deepseek-r1:70b
