@@ -1,8 +1,6 @@
 # Test-Modelle
 
 # RAG
-nomic-embed-text
-embeddinggemma-2:740m
 embeddinggemma:300m
 
 # New Modelle zum testen
