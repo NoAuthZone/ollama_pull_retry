@@ -1,0 +1,3 @@
+qwen3.8:27b-mlx
+gemma4:26b-mlx
+qwen3.6:35b-mlx
