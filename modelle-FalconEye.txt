@@ -1,4 +1,5 @@
 # Modellliste für ollama_pull_retry.py
 # Aufruf: python ollama_pull_retry.py -f modelle.txt
 qwen3-coder:30b
+qwen3-coder-next:q4_K_M
 embeddinggemma:300m
